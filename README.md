@@ -8,6 +8,7 @@
 
 <br/>
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-4338CA?style=flat-square)](https://aadithyaar-portfolio.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aadithya-a-r/)
 [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:aadithyaar22@gmail.com)
 [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black)](https://leetcode.com/u/Aadithya_AR/)
@@ -87,7 +88,7 @@ class Aadithya:
 |---------|-------------|-------|
 | [🧠 Adaptive RAG + XAI](https://github.com/Aadithyaar22/adaptive-rag-xai) | Production-grade RAG system with SHAP-style attribution, RAGAS evaluation & W&B tracking on ArXiv ML papers | LangChain · ChromaDB · SHAP · W&B · Gradio |
 | [🤖 AI Code Review Agent](https://github.com/Aadithyaar22/ai-code-review-agent) | Autonomous code review agent deployed on Cloud Run using Google ADK & Gemini 2.0 Flash | Google ADK · Gemini · FastAPI · GCP · Docker |
-| [🎙️ Parkinson's Voice Detection](https://github.com/Aadithyaar22/Parkinson-s_voice_detection) | Early Parkinson's detection from voice biomarkers using classical ML & signal processing | Scikit-learn · Librosa · SHAP |
+| [🎙️ Parkinson's Voice Detection](https://github.com/Aadithyaar22/Parkinson-s_voice_detection) | Voice-screening research prototype using wav2vec2 and subject-grouped evaluation | PyTorch · scikit-learn · SHAP |
 | [🤟 Silent Signs](https://github.com/Aadithyaar22/Silent_signs) | Real-time sign language recognition bridging communication gaps | OpenCV · MediaPipe · Deep Learning |
 | [📓 AI Notebook LLM](https://github.com/Aadithyaar22/ai-notebook-llm) | LLM-powered smart notebook that understands and answers questions over notes | LangChain · RAG · FastAPI |
 
